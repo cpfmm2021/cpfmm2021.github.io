@@ -1,37 +1,72 @@
 [
   {
-    "name": "Brian Math Tools",
-    "image": "images/math.svg",
-    "alt": "Graph of the parabola y = x² − 2 and the line y = x, with both intersections labeled",
-    "text": "Function graphs, geometry, fractions, statistics charts and other math figures for worksheets and tests.",
-    "url": ""
+    "id": "math", "name": "Brian Math Tools", "url": "", "cover": "graph",
+    "text": { "en": "Graphs, geometry, fractions, statistics charts and other math figures for worksheets and tests.", "ko": "함수 그래프, 도형, 분수, 통계 그래프처럼 학습지와 시험지에 넣을 수학 그림을 그립니다." },
+    "more": { "en": "Type a formula, a side length or a list of data and get a figure drawn to scale. Values can be hidden or replaced with x or ?, so the same figure works as a question and as its answer.", "ko": "식, 변의 길이, 자료를 입력하면 비율에 맞는 그림이 나옵니다. 값을 숨기거나 x, ?로 바꿀 수 있어 같은 그림으로 문제와 정답을 모두 만들 수 있습니다." },
+    "pictures": [
+      ["graph", "Function graphs with intersections", "함수 그래프와 교점"],
+      ["region", "Regions given by inequalities", "부등식의 영역"],
+      ["angles", "Inscribed and central angles", "원주각과 중심각"],
+      ["net", "Nets of solids", "입체도형의 전개도"],
+      ["cubes", "Stacked cubes", "쌓기나무"],
+      ["venn", "Venn diagrams", "벤 다이어그램"],
+      ["histogram", "Histograms and other charts", "히스토그램과 통계 그래프"],
+      ["moves", "Reflections, rotations and translations", "대칭, 회전, 평행이동"],
+      ["blocks", "Base-ten blocks", "십진 블록"],
+      ["fraction", "Fraction bars", "분수 막대"],
+      ["clocks", "Clocks with blanks for the time", "시각을 쓰는 시계 문제"],
+      ["sums", "Written sums", "세로셈"]
+    ]
   },
   {
-    "name": "Brian Science Tools",
-    "image": "images/science.svg",
-    "alt": "Circuit diagram with three resistors, a 3 volt cell and an open switch",
-    "text": "Circuit diagrams, light rays, forces, waves and atoms, drawn with standard textbook symbols.",
-    "url": ""
+    "id": "science", "name": "Brian Science Tools", "url": "", "cover": "circuit",
+    "text": { "en": "Circuits, lab setups, light rays, forces and other science diagrams with standard textbook symbols.", "ko": "회로도, 실험 장치, 빛의 경로, 힘처럼 교과서에 나오는 과학 그림을 그립니다." },
+    "more": { "en": "Choose the parts and enter the values. Arrows, rays and pointers follow the numbers: change the slope and the forces turn with it. In many drawings, labels can be replaced with blanks for a quiz.", "ko": "부품을 고르고 값을 넣으면 됩니다. 화살표와 광선, 바늘은 숫자에 맞춰 움직입니다. 빗면의 각도를 바꾸면 힘의 방향도 함께 바뀝니다. 많은 그림에서 이름표를 빈칸으로 바꿔 문제를 낼 수 있습니다." },
+    "pictures": [
+      ["circuit", "Circuit diagrams", "전기 회로도"],
+      ["lab", "Lab setups with labels", "이름표가 붙은 실험 장치"],
+      ["forces", "Forces on a slope", "빗면 위의 힘"],
+      ["lens", "Images formed by lenses and mirrors", "렌즈와 거울이 만드는 상"],
+      ["refraction", "Refraction at a surface", "빛의 굴절"],
+      ["atom", "Electron shells", "전자 껍질"],
+      ["molecule", "Structural formulas", "분자 구조식"],
+      ["periodic", "Periodic table, whole or in part", "주기율표 전체 또는 일부"],
+      ["foodweb", "Food webs", "먹이 그물"],
+      ["punnett", "Punnett squares", "퍼넷 사각형"],
+      ["moon", "Phases of the Moon", "달의 위상 변화"],
+      ["meter", "Scales to read", "눈금 읽기"]
+    ]
   },
   {
-    "name": "Brian Music Tools",
-    "image": "images/music.svg",
-    "alt": "Four measures of music in D major on two staves",
-    "text": "Short pieces of sheet music for handouts, quizzes and lesson notes.",
-    "url": ""
+    "id": "music", "name": "Brian Music Tools", "url": "", "cover": "score", "wide": true,
+    "text": { "en": "Short pieces of sheet music for handouts, quizzes and lesson notes.", "ko": "학습지, 시험지, 레슨 자료에 넣을 짧은 악보를 만듭니다." },
+    "more": { "en": "Write up to eight measures, note by note. Beams, stems and spacing are set for you. Note names can be printed under the staff or left as blanks for students to fill in.", "ko": "음표를 하나씩 눌러 여덟 마디까지 씁니다. 꼬리 묶음과 기둥, 간격은 알아서 맞춥니다. 계이름을 악보 아래에 적거나 학생이 채울 빈칸으로 남길 수 있습니다." },
+    "pictures": [
+      ["score", "A melody in D major", "라장조 가락"],
+      ["names", "With note names", "계이름 표시"],
+      ["blanks", "With blanks for the note names", "계이름을 쓰는 빈칸"],
+      ["rhythm", "Rhythm only, on one line", "한 줄로 된 리듬 악보"]
+    ]
   },
   {
-    "name": "Brian Hanzi Practice",
-    "image": "images/hanzi.png",
-    "alt": "Practice sheet for the character 校 with ten stroke order steps and cells to trace",
-    "text": "Writing practice sheets with stroke order, for Chinese characters and Korean hanja.",
-    "url": ""
+    "id": "hanzi", "name": "Brian Hanzi Practice", "url": "", "cover": "steps", "type": "png",
+    "text": { "en": "Writing practice sheets with stroke order, for Chinese characters and Korean hanja.", "ko": "획순이 나오는 한자 쓰기 학습지를 만듭니다. 한국 한자와 중국어 간체자를 지원합니다." },
+    "more": { "en": "Type the characters you are teaching or pick a level. Each one gets its stroke order, a model, fainter copies to trace and empty cells. Korean and Chinese forms are kept apart, because the same character can be written differently in each country.", "ko": "가르칠 한자를 입력하거나 급수를 고르면 글자마다 획순, 본보기, 흐린 글자, 빈칸이 차례로 나옵니다. 같은 한자도 나라마다 쓰는 법이 다를 수 있어 한국과 중국의 글자를 따로 다룹니다." },
+    "pictures": [
+      ["steps", "Stroke order and tracing", "획순과 따라 쓰기"],
+      ["page", "A page with pinyin, radical and stroke count", "훈음, 부수, 획수가 있는 학습지"],
+      ["quiz", "A page with blanks for the pinyin", "훈음을 쓰는 빈칸이 있는 학습지"]
+    ]
   },
   {
-    "name": "Brian Star Map",
-    "image": "images/stars.svg",
-    "alt": "Map of the night sky over Seoul with constellation lines and a compass ring",
-    "text": "The night sky over any city at the date and time you choose.",
-    "url": ""
+    "id": "stars", "name": "Brian Star Map", "url": "", "cover": "seoul", "dark": true,
+    "text": { "en": "The night sky over any city at the date and time you choose.", "ko": "고른 날짜와 시각, 도시의 밤하늘을 별자리 지도로 그립니다." },
+    "more": { "en": "The stars are placed by calculation from the date, time and place, so a map of a wedding or a birthday shows the sky as it was. You can also draw one constellation on its own.", "ko": "날짜, 시각, 장소로 별의 위치를 계산하므로 결혼식 날이나 태어난 날의 하늘을 그대로 볼 수 있습니다. 별자리 하나만 크게 그릴 수도 있습니다." },
+    "pictures": [
+      ["seoul", "Seoul, December 16, 2026, 9 pm", "서울, 2026년 12월 16일 오후 9시"],
+      ["paris", "Paris, June 21, 2027, 11:30 pm", "파리, 2027년 6월 21일 오후 11시 30분"],
+      ["sydney", "Sydney, January 1, 2027, 10 pm", "시드니, 2027년 1월 1일 오후 10시"],
+      ["orion", "Orion", "오리온자리"]
+    ]
   }
 ]
