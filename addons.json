@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Brian Math Tools",
+    "image": "images/math.svg",
+    "alt": "Graph of the parabola y = x² − 2 and the line y = x, with both intersections labeled",
+    "text": "Function graphs, geometry, fractions, statistics charts and other math figures for worksheets and tests.",
+    "url": ""
+  },
+  {
+    "name": "Brian Science Tools",
+    "image": "images/science.svg",
+    "alt": "Circuit diagram with three resistors, a 3 volt cell and an open switch",
+    "text": "Circuit diagrams, light rays, forces, waves and atoms, drawn with standard textbook symbols.",
+    "url": ""
+  },
+  {
+    "name": "Brian Music Tools",
+    "image": "images/music.svg",
+    "alt": "Four measures of music in D major on two staves",
+    "text": "Short pieces of sheet music for handouts, quizzes and lesson notes.",
+    "url": ""
+  },
+  {
+    "name": "Brian Hanzi Practice",
+    "image": "images/hanzi.png",
+    "alt": "Practice sheet for the character 校 with ten stroke order steps and cells to trace",
+    "text": "Writing practice sheets with stroke order, for Chinese characters and Korean hanja.",
+    "url": ""
+  },
+  {
+    "name": "Brian Star Map",
+    "image": "images/stars.svg",
+    "alt": "Map of the night sky over Seoul with constellation lines and a compass ring",
+    "text": "The night sky over any city at the date and time you choose.",
+    "url": ""
+  }
+]

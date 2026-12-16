@@ -3,37 +3,67 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brian Lee — Audio tools for creators</title>
-<meta name="description" content="Brian Lee builds audio and music add-ons for Adobe Express, made for indie and amateur creators.">
-<style>
-  :root { --fg:#1b1b1f; --muted:#5d5d66; --accent:#5b4bff; --bg:#fafafa; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--fg); background:var(--bg); line-height:1.6; }
-  main { max-width:720px; margin:0 auto; padding:72px 24px; }
-  h1 { font-size:2.4rem; margin:0 0 8px; letter-spacing:-0.02em; }
-  .tag { color:var(--accent); font-weight:600; margin:0 0 32px; }
-  h2 { font-size:1.15rem; margin:40px 0 8px; }
-  p, li { color:var(--muted); }
-  a { color:var(--accent); }
-  footer { margin-top:64px; font-size:.85rem; color:var(--muted); }
-</style>
+<title>Brian Lee: add-ons for Adobe Express</title>
+<meta name="description" content="Brian Lee makes Adobe Express add-ons that draw graphs, circuit diagrams, sheet music, character practice sheets and star maps.">
+<link rel="canonical" href="https://cpfmm2021.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-  <h1>Brian Lee</h1>
-  <p class="tag">Audio &amp; music add-ons for Adobe Express</p>
+  <section class="intro">
+    <h1>Brian Lee</h1>
+    <p>I make add-ons for Adobe Express. Each one draws something that takes a long time by hand, like a function graph, a circuit diagram or a line of music. You enter the values, and the drawing goes into your design.</p>
+  </section>
 
-  <p>I build simple audio tools that help indie and amateur creators add sound and music to their designs and videos, without needing a DAW.</p>
-
+  <section class="addons">
   <h2>Add-ons</h2>
-  <p>Coming soon. The first add-on is in development.</p>
-
-  <h2>Contact</h2>
-  <p>Questions, feedback or bug reports: <a href="https://github.com/cpfmm2021/cpfmm2021.github.io/issues">open an issue on GitHub</a>.</p>
-
-  <footer>
-    <a href="privacy.html">Privacy Policy</a> · © 2026 Brian Lee
-  </footer>
+  <!-- cards -->
+  <p>In development. None of these is published yet.</p>
+  <ul class="cards">
+    <li class="card">
+      <img src="images/math.svg" alt="Graph of the parabola y = x² − 2 and the line y = x, with both intersections labeled" width="800" height="600">
+      <div>
+        <h3>Brian Math Tools</h3>
+        <p>Function graphs, geometry, fractions, statistics charts and other math figures for worksheets and tests.</p>
+      </div>
+    </li>
+    <li class="card">
+      <img src="images/science.svg" alt="Circuit diagram with three resistors, a 3 volt cell and an open switch" width="800" height="600">
+      <div>
+        <h3>Brian Science Tools</h3>
+        <p>Circuit diagrams, light rays, forces, waves and atoms, drawn with standard textbook symbols.</p>
+      </div>
+    </li>
+    <li class="card">
+      <img src="images/music.svg" alt="Four measures of music in D major on two staves" width="800" height="600">
+      <div>
+        <h3>Brian Music Tools</h3>
+        <p>Short pieces of sheet music for handouts, quizzes and lesson notes.</p>
+      </div>
+    </li>
+    <li class="card">
+      <img src="images/hanzi.png" alt="Practice sheet for the character 校 with ten stroke order steps and cells to trace" width="800" height="600" loading="lazy">
+      <div>
+        <h3>Brian Hanzi Practice</h3>
+        <p>Writing practice sheets with stroke order, for Chinese characters and Korean hanja.</p>
+      </div>
+    </li>
+    <li class="card">
+      <img src="images/stars.svg" alt="Map of the night sky over Seoul with constellation lines and a compass ring" width="800" height="600" loading="lazy">
+      <div>
+        <h3>Brian Star Map</h3>
+        <p>The night sky over any city at the date and time you choose.</p>
+      </div>
+    </li>
+  </ul>
+  <!-- /cards -->
+  </section>
 </main>
+<footer>
+  <span>© 2026 Brian Lee</span>
+  <a href="privacy.html">Privacy policy</a>
+  <a href="https://github.com/cpfmm2021/cpfmm2021.github.io/issues">Questions and bug reports</a>
+</footer>
 </body>
 </html>
