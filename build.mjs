@@ -15,11 +15,11 @@ const TEXT = {
     en: {
         base: "/", other: "한국어", otherCode: "ko", addons: "Add-ons", contact: "Contact", privacy: "Privacy policy",
         title: "Brian Lee: add-ons for Adobe Express",
-        description: "Brian Lee makes Adobe Express add-ons that draw graphs, circuit diagrams, sheet music, character practice sheets and star maps.",
+        description: "Brian Lee makes Adobe Express add-ons that draw graphs, circuit diagrams, sheet music, drum charts, character practice sheets and star maps.",
         intro: "Add-ons for Adobe Express. Each one draws something that takes a long time by hand, like a function graph, a circuit diagram or a line of music. You enter the values, and the drawing goes into your design.",
         overview: [
             ["For lessons", "{math}, {science}, {music} and {hanzi} make the figures for worksheets, tests and handouts. Many can leave out values or labels, so students fill them in."],
-            ["For posters and gifts", "{stars} draws the sky of a wedding, a birthday or any other night, with a title and the date below it."],
+            ["For posters and gifts", "{stars} draws your constellation, or the sky of a wedding, a birthday or any other night, with a title and the date below it."],
             ["How they work", "Enter your values, check the preview and add the drawing to your page. It is calculated from what you enter, without AI image generation, and you can still change its colors and size in Adobe Express."]
         ],
         none: "In development. None of these is published yet.", some: "Add-ons without a link to Adobe Express are still in development.",
@@ -35,11 +35,11 @@ const TEXT = {
     ko: {
         base: "/ko/", other: "English", otherCode: "en", addons: "애드온", contact: "문의하기", privacy: "개인정보 처리방침 (영어)",
         title: "Brian Lee: Adobe Express 애드온",
-        description: "Brian Lee가 만드는 Adobe Express 애드온. 함수 그래프, 회로도, 악보, 한자 쓰기 학습지, 별자리 지도를 그립니다.",
+        description: "Brian Lee가 만드는 Adobe Express 애드온. 함수 그래프, 회로도, 악보, 드럼보, 한자 쓰기 학습지, 별자리 지도를 그립니다.",
         intro: "함수 그래프, 회로도, 악보처럼 손으로 그리려면 오래 걸리는 것을 대신 그려 주는 Adobe Express 애드온입니다. 값을 입력하면 그림이 디자인에 들어갑니다.",
         overview: [
             ["수업 자료", "{math}, {science}, {music}, {hanzi}로 학습지와 시험지, 유인물에 넣을 그림을 만듭니다. 값이나 이름표를 비워 학생이 채우는 문제로 만들 수 있는 그림이 많습니다."],
-            ["포스터와 선물", "{stars}으로 결혼식 날이나 태어난 날의 밤하늘을 그리고, 아래에 제목과 날짜를 넣습니다."],
+            ["포스터와 선물", "{stars}으로 내 별자리나 결혼식 날, 태어난 날의 밤하늘을 그리고, 아래에 제목과 날짜를 넣습니다."],
             ["사용 방법", "값을 입력하고 미리보기를 확인한 뒤 페이지에 넣습니다. AI로 이미지를 생성하지 않고 입력한 값으로 계산해 그리며, 넣은 뒤에도 Adobe Express에서 색과 크기를 바꿀 수 있습니다."]
         ],
         none: "모두 개발 중이며 아직 출시하지 않았습니다.", some: "Adobe Express 링크가 없는 애드온은 개발 중입니다.",
