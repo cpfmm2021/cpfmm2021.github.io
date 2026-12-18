@@ -54,6 +54,11 @@ const TEXT = {
     }
 };
 
+const icon = (a, size) => {
+    const path = `images/icons/${a.id}.png`;
+    if (!existsSync(join(ROOT, path))) throw new Error(`${path} is missing`);
+    return `<img class="icon" src="/${path}" alt="" width="${size}" height="${size}">`;
+};
 const pathOf = (addon, name, language) => `images/${addon.id}/${name}.${addon.dark ? "en" : language}.${addon.type ?? "svg"}`;
 
 function picture(addon, name, language, caption, attributes = "") {
@@ -87,7 +92,7 @@ function page(language, path, { title, description, main }) {
 </head>
 <body>
 <header>
-  <a class="home" href="${t.base}">Brian Lee</a>
+  <a class="home" href="${t.base}"><img src="/images/icons/brian-lee.png" alt="" width="28" height="28">Brian Lee</a>
   <nav>
     <a href="${t.base}#addons">${t.addons}</a>
     <a href="#contact">${t.contact}</a>
@@ -158,7 +163,7 @@ ${addons
         const cover = a.pictures.find(([name]) => name === a.cover);
         return `    <li class="card"><a href="${t.base}${a.id}/">
       <span class="paper${a.dark ? " dark" : ""}">${picture(a, a.cover, language, captionOf(cover), i > 2 ? ' loading="lazy"' : "")}</span>
-      <h3>${esc(a.name)}</h3>
+      <h3>${icon(a, 40)}${esc(a.name)}</h3>
       <p>${esc(a.text[language])}</p>
     </a></li>`;
     })
@@ -173,7 +178,7 @@ ${contact(t, t.general)}`
             title: `${a.name} for Adobe Express`,
             description: a.text[language],
             main: `<section class="intro">
-  <h1>${esc(a.name)}</h1>
+  <h1 class="named">${icon(a, 88)}${esc(a.name)}</h1>
   <p>${esc(a.more[language])}</p>
   <p class="status">${a.url ? `<a class="open" href="${esc(a.url)}">${t.open}</a>` : t.soon}</p>
 </section>
