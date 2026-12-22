@@ -50,6 +50,7 @@ section + section { margin-top: clamp(56px, 8vw, 96px); }
 .about dt { font-weight: 700; }
 .about dd { margin: 2px 0 20px; }
 .intro .status { font-size: 1rem; color: var(--muted); }
+.intro .note { margin-top: 10px; max-width: 46em; font-size: .95rem; color: var(--muted); }
 .open, form button {
   display: inline-block;
   border: 0;
@@ -99,6 +100,13 @@ h1.named { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; 
 .gallery > div { grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 32px 24px; }
 .gallery.wide > div { grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); }
 .gallery.wide .paper { aspect-ratio: 5 / 2; }
+/* Screens of an add-on are 17 by 10. On a card the left part is shown, where the result is. */
+.gallery.screens > div { grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); }
+.gallery.screens .paper { aspect-ratio: 17 / 10; }
+.card .paper.screen img { object-fit: cover; object-position: left center; }
+/* An add-on without pictures shows its icon. */
+.card .paper.plain { display: grid; place-items: center; background: #eef1f4; }
+.card .paper.plain img { width: 38%; height: auto; }
 figure { margin: 0; }
 figure .paper { border: 1px solid var(--line); cursor: zoom-in; }
 figure .paper:hover { border-color: var(--link); }
