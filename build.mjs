@@ -1,6 +1,7 @@
 // Writes every page except privacy.html, in English and Korean, from addons.json and the texts below.
 // When an add-on is published, fill in its "url" and run: node build.mjs
 // "trial" is the private link to a test version; it is shown until there is a "url".
+// "shots": screens of the add-on (images/<id>/screen-<name>.png, English only), shown above the pictures.
 // "one": the pictures exist in English only. "screens": they are screens of the add-on, not drawings. No pictures: the icon is shown.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -190,7 +191,20 @@ ${contact(t, t.general)}`
   <h1 class="named">${icon(a, 88)}${esc(a.name)}</h1>
   <p>${esc(a.more[language])}</p>
   <p class="status">${a.url ? `<a class="open" href="${esc(a.url)}">${t.open}</a>` : a.trial ? `<a class="open" href="${esc(a.trial)}" rel="nofollow">${t.trial}</a>` : t.soon}</p>${!a.url && a.trial ? `\n  <p class="note">${t.trialNote}</p>` : ""}
-</section>${a.pictures.length === 0 ? "" : `
+</section>${!a.shots ? "" : `
+<section class="gallery screens">
+  <h2>${t.screens}</h2>
+  <p>${t.shown}</p>
+  <div>
+${a.shots
+    .map(p => {
+        const path = `images/${a.id}/screen-${p[0]}.png`;
+        if (!existsSync(join(ROOT, path))) throw new Error(`${path} is missing`);
+        return `    <figure><a class="paper screen" href="/${path}"><img src="/${path}" alt="${esc(captionOf(p))}" loading="lazy"></a><figcaption>${esc(captionOf(p))}</figcaption></figure>`;
+    })
+    .join("\n")}
+  </div>
+</section>`}${a.pictures.length === 0 ? "" : `
 <section class="gallery${a.wide ? " wide" : ""}${a.screens ? " screens" : ""}">
   <h2>${a.screens ? t.screens : t.gallery}</h2>
   <p>${a.screens ? t.shown : t.made}</p>

@@ -74,7 +74,34 @@
         "세로셈"
       ]
     ],
-    "trial": "https://adobesparkpost.app.link/TR9Mb7TXFLb?mode=private&claimCode=w4kgl29h9:HHQOH236"
+    "trial": "https://adobesparkpost.app.link/TR9Mb7TXFLb?mode=private&claimCode=w4kgl29h9:HHQOH236",
+    "shots": [
+      [
+        "graphs",
+        "Type a formula and its graph is drawn to scale",
+        "식을 입력하면 그래프를 정확한 비율로 그립니다"
+      ],
+      [
+        "geometry",
+        "Triangles, angles and solids from the lengths you type",
+        "입력한 길이로 그리는 삼각형, 각, 입체도형"
+      ],
+      [
+        "statistics",
+        "Charts from a list of data",
+        "자료 목록으로 만드는 통계 그래프"
+      ],
+      [
+        "numbers",
+        "Fractions, base-ten blocks, clocks and written sums",
+        "분수, 수 모형, 시계, 세로셈"
+      ],
+      [
+        "answers",
+        "One figure for the question, the same one for the answer key",
+        "문제용 그림과 정답지용 그림을 한 번에"
+      ]
+    ]
   },
   {
     "id": "science",
@@ -181,7 +208,34 @@
         "단층과 지층"
       ]
     ],
-    "trial": "https://adobesparkpost.app.link/TR9Mb7TXFLb?mode=private&claimCode=wh325jgm4:M7U8P8AO"
+    "trial": "https://adobesparkpost.app.link/TR9Mb7TXFLb?mode=private&claimCode=wh325jgm4:M7U8P8AO",
+    "shots": [
+      [
+        "physics",
+        "Circuits, forces, energy and ray diagrams from your values",
+        "값을 넣어 그리는 회로, 힘, 에너지, 광선 그림"
+      ],
+      [
+        "chemistry",
+        "Lab setups, atoms and the periodic table",
+        "실험 장치, 원자, 주기율표"
+      ],
+      [
+        "biology",
+        "Cells, plants, cell division and genetics",
+        "세포, 식물, 세포 분열, 유전"
+      ],
+      [
+        "earth-and-space",
+        "Moon phases, planets, rock layers and fronts",
+        "달의 위상, 행성, 지층, 전선"
+      ],
+      [
+        "answers",
+        "One figure for the question, the same one for the answer key",
+        "문제용 그림과 정답지용 그림을 한 번에"
+      ]
+    ]
   },
   {
     "id": "music",
@@ -234,7 +288,34 @@
         "악보 위에 얹는 기호"
       ]
     ],
-    "trial": "https://adobesparkpost.app.link/TR9Mb7TXFLb?mode=private&claimCode=wlm9l69k8:60RMC63I"
+    "trial": "https://adobesparkpost.app.link/TR9Mb7TXFLb?mode=private&claimCode=wlm9l69k8:60RMC63I",
+    "shots": [
+      [
+        "score",
+        "Write a few measures of music for a worksheet",
+        "학습지에 넣을 몇 마디 악보 쓰기"
+      ],
+      [
+        "note-names",
+        "Note-name questions with an answer key",
+        "계이름 문제와 정답지"
+      ],
+      [
+        "drums",
+        "Tap a grid to write a drum chart",
+        "칸을 눌러 쓰는 드럼보"
+      ],
+      [
+        "symbols",
+        "Mark up any score with music symbols",
+        "악보 위에 올리는 음악 기호"
+      ],
+      [
+        "staff-paper",
+        "Staff paper, grand staff and tab that fit the page",
+        "페이지에 맞는 오선지, 큰보표, 타브"
+      ]
+    ]
   },
   {
     "id": "hanzi",
@@ -267,7 +348,34 @@
         "훈음을 쓰는 빈칸이 있는 학습지"
       ]
     ],
-    "trial": "https://adobesparkpost.app.link/TR9Mb7TXFLb?mode=private&claimCode=w9jg3jn18:1QM8IUK6"
+    "trial": "https://adobesparkpost.app.link/TR9Mb7TXFLb?mode=private&claimCode=w9jg3jn18:1QM8IUK6",
+    "shots": [
+      [
+        "tracing",
+        "Type Chinese characters and get a tracing sheet",
+        "한자를 입력하면 따라 쓰기 학습지가 됩니다"
+      ],
+      [
+        "stroke-order",
+        "Stroke order with numbers and direction arrows",
+        "번호와 방향 화살표로 보여 주는 획순"
+      ],
+      [
+        "quiz",
+        "Blank out the reading or stroke count for a quiz",
+        "훈음이나 획수를 비워 만드는 시험지"
+      ],
+      [
+        "levels",
+        "Pick characters by Hanja grade or HSK level",
+        "한자 급수나 HSK 급수로 글자 고르기"
+      ],
+      [
+        "forms",
+        "Korean Hanja and Simplified Chinese, each in its own form",
+        "한국 한자와 중국어 간체자를 각자의 자형으로"
+      ]
+    ]
   },
   {
     "id": "hangul",
@@ -354,7 +462,34 @@
         "전갈자리"
       ]
     ],
-    "trial": "https://adobesparkpost.app.link/TR9Mb7TXFLb?mode=private&claimCode=w9lg89j1g:3OZE98B9"
+    "trial": "https://adobesparkpost.app.link/TR9Mb7TXFLb?mode=private&claimCode=w9lg89j1g:3OZE98B9",
+    "shots": [
+      [
+        "night-sky",
+        "The night sky over any city, on any date",
+        "어느 도시, 어느 날짜의 밤하늘이든"
+      ],
+      [
+        "constellations",
+        "Any of the 88 constellations, drawn large",
+        "88개 별자리를 하나씩 크게"
+      ],
+      [
+        "birthday-signs",
+        "Birthday signs with their dates",
+        "날짜가 적힌 생일 별자리"
+      ],
+      [
+        "themes",
+        "Eight color themes for the map, text and page",
+        "지도, 글자, 바탕에 쓰는 여덟 가지 색 테마"
+      ],
+      [
+        "pick-out",
+        "Pick out a constellation, with the Moon of that night",
+        "그날 밤의 달과 함께 별자리 하나 돋보이게"
+      ]
+    ]
   },
   {
     "id": "stitch",
