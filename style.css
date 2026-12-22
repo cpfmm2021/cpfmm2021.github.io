@@ -156,3 +156,5 @@ footer {
   color: var(--muted);
   font-size: .95rem;
 }
+/* A sample video is as wide as the text column allows. */
+.gallery.sample video { display: block; width: 100%; max-width: 960px; height: auto; margin-top: 20px; background: #e9edf2; }

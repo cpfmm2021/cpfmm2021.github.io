@@ -1,6 +1,7 @@
 // Writes every page except privacy.html, in English and Korean, from addons.json and the texts below.
 // When an add-on is published, fill in its "url" and run: node build.mjs
 // "trial" is the private link to a test version; it is shown until there is a "url".
+// "video": a sample video (videos/<id>.mp4 with the poster videos/<id>.jpg); its text describes it for screen readers.
 // "shots": screens of the add-on (images/<id>/screen-<name>.png, English only), shown above the pictures.
 // "one": the pictures exist in English only. "screens": they are screens of the add-on, not drawings. No pictures: the icon is shown.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -29,6 +30,7 @@ const TEXT = {
         none: "None of these is published in the Adobe Express add-on marketplace yet. Each page has a link to a test version.", some: "Add-ons without a link to Adobe Express are still in development.",
         soon: "In development, not published yet.", open: "Open in Adobe Express",
         trial: "Try the test version in Adobe Express", trialNote: "Not published in the marketplace yet. The link adds a test version to your Adobe Express account, and it can change or stop working.",
+        sample: "Sample video", sampleNote: "The panel is the add-on itself, recorded while it was used. The worksheet stands in for an Adobe Express page. No sound.",
         screens: "How it looks", shown: "The add-on with results it made. Select a picture to see it larger.",
         gallery: "What it draws", made: "Every picture here was drawn by the add-on. Select one to see it larger.",
         data: "Privacy", dataText: "The add-on works in your browser. It does not send what you enter or the files you choose to me or anyone else, and there is no account to create.",
@@ -52,6 +54,7 @@ const TEXT = {
         none: "아직 Adobe Express 애드온 마켓에 출시한 것은 없습니다. 애드온마다 시험판 링크가 있습니다.", some: "Adobe Express 링크가 없는 애드온은 개발 중입니다.",
         soon: "개발 중이며 아직 출시하지 않았습니다.", open: "Adobe Express에서 열기",
         trial: "Adobe Express에서 시험판 써 보기", trialNote: "아직 마켓에 출시하지 않았습니다. 링크를 누르면 내 Adobe Express 계정에 시험판이 추가되며, 시험판은 바뀌거나 중단될 수 있습니다.",
+        sample: "샘플 영상", sampleNote: "오른쪽 패널은 실제 애드온을 조작하며 녹화한 것이고, 학습지는 Adobe Express 페이지를 대신한 예시입니다. 소리는 없습니다.",
         screens: "화면", shown: "애드온 화면과 애드온이 만든 결과입니다. 누르면 크게 볼 수 있습니다.",
         gallery: "그릴 수 있는 것", made: "모두 이 애드온으로 그린 그림입니다. 누르면 크게 볼 수 있습니다.",
         data: "개인정보", dataText: "애드온은 사용자의 브라우저 안에서 동작합니다. 입력한 내용과 고른 파일을 저에게도 다른 곳에도 보내지 않으며, 가입할 필요가 없습니다.",
@@ -191,7 +194,12 @@ ${contact(t, t.general)}`
   <h1 class="named">${icon(a, 88)}${esc(a.name)}</h1>
   <p>${esc(a.more[language])}</p>
   <p class="status">${a.url ? `<a class="open" href="${esc(a.url)}">${t.open}</a>` : a.trial ? `<a class="open" href="${esc(a.trial)}" rel="nofollow">${t.trial}</a>` : t.soon}</p>${!a.url && a.trial ? `\n  <p class="note">${t.trialNote}</p>` : ""}
-</section>${!a.shots ? "" : `
+</section>${!a.video ? "" : `
+<section class="gallery sample">
+  <h2>${t.sample}</h2>
+  <p>${t.sampleNote}</p>
+  <video controls muted playsinline preload="none" width="1280" height="720" poster="/videos/${a.id}.jpg" aria-label="${esc(a.video[language])}"><source src="/videos/${a.id}.mp4" type="video/mp4"></video>
+</section>`}${!a.shots ? "" : `
 <section class="gallery screens">
   <h2>${t.screens}</h2>
   <p>${t.shown}</p>

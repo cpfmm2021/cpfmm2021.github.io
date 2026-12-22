@@ -101,7 +101,11 @@
         "One figure for the question, the same one for the answer key",
         "문제용 그림과 정답지용 그림을 한 번에"
       ]
-    ]
+    ],
+    "video": {
+      "en": "A formula is typed, its graph appears, and the graph and a bar chart are added to a worksheet.",
+      "ko": "식을 입력하면 그래프가 그려지고, 그래프와 막대그래프를 학습지에 넣는 과정"
+    }
   },
   {
     "id": "science",
