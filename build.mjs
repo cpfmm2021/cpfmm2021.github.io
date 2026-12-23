@@ -19,13 +19,11 @@ const TEXT = {
     en: {
         base: "/", other: "한국어", otherCode: "ko", addons: "Add-ons", contact: "Contact", privacy: "Privacy policy",
         title: "Brian Lee: add-ons for Adobe Express",
-        description: "Brian Lee makes Adobe Express add-ons that draw graphs, circuit diagrams, sheet music, practice sheets, star maps and craft charts, and that fit music to videos.",
-        intro: "Add-ons for Adobe Express. Each one makes something that takes a long time by hand, like a function graph, a circuit diagram, a line of music or a video cut to the beat. The result goes into your design, ready to print or post.",
+        description: "Brian Lee makes Adobe Express add-ons that draw math and science figures for worksheets, tests and handouts.",
+        intro: "Add-ons for Adobe Express. Each one makes something that takes a long time by hand, like a function graph, a geometry figure or a circuit diagram. The result goes into your design, ready to print.",
         overview: [
-            ["For lessons", "{math}, {science}, {music}, {hanzi} and {hangul} make the figures and practice sheets for worksheets, tests and handouts. Many can leave out values or labels, so students fill them in."],
-            ["For posters, gifts and crafts", "{stars} draws your constellation, or the sky of a wedding, a birthday or any other night. {stitch} draws cross-stitch, knitting and quilt charts."],
-            ["For short videos", "{fit} cuts or repeats a song to the length you need. {slides} makes a page move to the beat, and {reveal} changes one photo to another when the music drops."],
-            ["What they share", "Every result is calculated from your numbers or your files, without AI image generation. The add-ons work in your browser and send nothing to a server. Drawings go into the page as shapes and text, so they stay sharp in print and can be recolored and resized."]
+            ["For lessons", "{math} and {science} make the figures for worksheets, tests and handouts. Many can leave out values or labels, so students fill them in."],
+            ["What they share", "Every result is calculated from your numbers, without AI image generation. The add-ons work in your browser and send nothing to a server. Drawings go into the page as shapes and text, so they stay sharp in print and can be recolored and resized."]
         ],
         none: "None of these is published in the Adobe Express add-on marketplace yet. Each page has a link to a test version.", some: "Add-ons without a link to Adobe Express are still in development.",
         soon: "In development, not published yet.", open: "Open in Adobe Express",
@@ -43,13 +41,11 @@ const TEXT = {
     ko: {
         base: "/ko/", other: "English", otherCode: "en", addons: "애드온", contact: "문의하기", privacy: "개인정보 처리방침 (영어)",
         title: "Brian Lee: Adobe Express 애드온",
-        description: "Brian Lee가 만드는 Adobe Express 애드온. 함수 그래프, 회로도, 악보, 쓰기 학습지, 별자리 지도, 공예 도안을 그리고 음악을 영상에 맞춥니다.",
-        intro: "함수 그래프, 회로도, 악보, 박자에 맞춘 영상처럼 손으로 만들려면 오래 걸리는 것을 대신 만들어 주는 Adobe Express 애드온입니다. 결과는 디자인에 바로 들어가 인쇄하거나 올릴 수 있습니다.",
+        description: "Brian Lee가 만드는 Adobe Express 애드온. 학습지, 시험지, 유인물에 넣을 수학과 과학 그림을 그립니다.",
+        intro: "함수 그래프, 도형, 회로도처럼 손으로 그리려면 오래 걸리는 것을 대신 그려 주는 Adobe Express 애드온입니다. 결과는 디자인에 바로 들어가 인쇄할 수 있습니다.",
         overview: [
-            ["수업 자료", "{math}, {science}, {music}, {hanzi}, {hangul}로 학습지와 시험지, 유인물에 넣을 그림과 쓰기 연습지를 만듭니다. 값이나 이름표를 비워 학생이 채우는 문제로 만들 수 있는 그림이 많습니다."],
-            ["포스터, 선물, 공예", "{stars}으로 내 별자리나 결혼식 날, 태어난 날의 밤하늘을 그립니다. {stitch}로 십자수, 뜨개, 퀼트 도안을 그립니다."],
-            ["짧은 영상", "{fit}으로 음악을 원하는 길이에 맞춰 자르거나 반복합니다. {slides}로 페이지를 박자에 맞춰 움직이고, {reveal}로 음악이 터지는 순간 사진을 바꿉니다."],
-            ["공통점", "모든 결과는 AI로 생성하지 않고 넣은 숫자와 파일로 계산해 만듭니다. 애드온은 브라우저 안에서 동작하며 서버로 아무것도 보내지 않습니다. 그림은 도형과 글자로 페이지에 들어가 인쇄해도 선명하고, 색과 크기를 바꿀 수 있습니다."]
+            ["수업 자료", "{math}, {science}로 학습지와 시험지, 유인물에 넣을 그림을 만듭니다. 값이나 이름표를 비워 학생이 채우는 문제로 만들 수 있는 그림이 많습니다."],
+            ["공통점", "모든 결과는 AI로 생성하지 않고 넣은 숫자로 계산해 만듭니다. 애드온은 브라우저 안에서 동작하며 서버로 아무것도 보내지 않습니다. 그림은 도형과 글자로 페이지에 들어가 인쇄해도 선명하고, 색과 크기를 바꿀 수 있습니다."]
         ],
         none: "아직 Adobe Express 애드온 마켓에 출시한 것은 없습니다. 애드온마다 시험판 링크가 있습니다.", some: "Adobe Express 링크가 없는 애드온은 개발 중입니다.",
         soon: "개발 중이며 아직 출시하지 않았습니다.", open: "Adobe Express에서 열기",
