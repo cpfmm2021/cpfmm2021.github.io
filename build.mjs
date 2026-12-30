@@ -12,28 +12,26 @@ const SITE = "https://cpfmm2021.github.io";
 // Web app address of contact-inbox.gs. CONTACT_URL replaces it for tests.
 const INBOX = process.env.CONTACT_URL ?? "https://script.google.com/macros/s/AKfycby9nE482R9wCaUM1N_gxOsG9NbOiNHXg9wJTLmmZRcMTNzHM9uLnv71AOOM1qHIxNEa/exec";
 if (!INBOX) console.warn("The contact form has no address yet: do not publish.");
-const addons = JSON.parse(readFileSync(join(ROOT, "addons.json"), "utf8"));
+// Only published add-ons (those with a "url") are shown. addons.json is served to the public, so keep add-ons that are not published out of it.
+const addons = JSON.parse(readFileSync(join(ROOT, "addons.json"), "utf8")).filter(a => a.url);
 const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 
 const TEXT = {
     en: {
         base: "/", other: "한국어", otherCode: "ko", addons: "Add-ons", contact: "Contact", privacy: "Privacy policy",
         title: "Brian Lee: add-ons for Adobe Express",
-        description: "Brian Lee makes Adobe Express add-ons that draw math and science figures for worksheets, tests and handouts.",
-        intro: "Add-ons for Adobe Express. Each one makes something that takes a long time by hand, like a function graph, a geometry figure or a circuit diagram. The result goes into your design, ready to print.",
-        overview: [
-            ["For lessons", "{math} and {science} make the figures for worksheets, tests and handouts. Many can leave out values or labels, so students fill them in."],
-            ["What they share", "Every result is calculated from your numbers, without AI image generation. The add-ons work in your browser and send nothing to a server. Drawings go into the page as shapes and text, so they stay sharp in print and can be recolored and resized."]
-        ],
-        none: "None of these is published in the Adobe Express add-on marketplace yet. Each page has a link to a test version.", some: "Add-ons without a link to Adobe Express are still in development.",
+        description: "Brian Lee makes add-ons for Adobe Express.",
+        intro: "I make add-ons for Adobe Express. Add-ons are listed here once they are published.",
+        overview: [],
+        none: "No add-on is published yet.", some: "",
         soon: "In development, not published yet.", open: "Open in Adobe Express",
         trial: "Try the test version in Adobe Express", trialNote: "Not published in the marketplace yet. The link adds a test version to your Adobe Express account, and it can change or stop working.",
-        sample: "Sample video", sampleNote: "The panel is the add-on itself, recorded while it was used. The worksheet stands in for an Adobe Express page. No sound.",
+        sample: "Sample video", sampleNote: "The panel is the add-on itself, recorded while it was used. No sound.",
         screens: "How it looks", shown: "The add-on with results it made. Select a picture to see it larger.",
         gallery: "What it draws", made: "Every picture here was drawn by the add-on. Select one to see it larger.",
         data: "Privacy", dataText: "The add-on works in your browser. It does not send what you enter or the files you choose to me or anyone else, and there is no account to create.",
         all: "All add-ons",
-        contactText: "Questions, bug reports and requests for a drawing that is missing are all welcome.",
+        contactText: "Questions, bug reports and requests are all welcome.",
         about: "About", general: "Something else", email: "Your email", message: "Message", send: "Send",
         sending: "Sending…", sent: "Sent. I will reply to your email address.", failed: "Not sent. Check your connection and try again.",
         use: "I use your email address only to reply."
@@ -41,21 +39,18 @@ const TEXT = {
     ko: {
         base: "/ko/", other: "English", otherCode: "en", addons: "애드온", contact: "문의하기", privacy: "개인정보 처리방침 (영어)",
         title: "Brian Lee: Adobe Express 애드온",
-        description: "Brian Lee가 만드는 Adobe Express 애드온. 학습지, 시험지, 유인물에 넣을 수학과 과학 그림을 그립니다.",
-        intro: "함수 그래프, 도형, 회로도처럼 손으로 그리려면 오래 걸리는 것을 대신 그려 주는 Adobe Express 애드온입니다. 결과는 디자인에 바로 들어가 인쇄할 수 있습니다.",
-        overview: [
-            ["수업 자료", "{math}, {science}로 학습지와 시험지, 유인물에 넣을 그림을 만듭니다. 값이나 이름표를 비워 학생이 채우는 문제로 만들 수 있는 그림이 많습니다."],
-            ["공통점", "모든 결과는 AI로 생성하지 않고 넣은 숫자로 계산해 만듭니다. 애드온은 브라우저 안에서 동작하며 서버로 아무것도 보내지 않습니다. 그림은 도형과 글자로 페이지에 들어가 인쇄해도 선명하고, 색과 크기를 바꿀 수 있습니다."]
-        ],
-        none: "아직 Adobe Express 애드온 마켓에 출시한 것은 없습니다. 애드온마다 시험판 링크가 있습니다.", some: "Adobe Express 링크가 없는 애드온은 개발 중입니다.",
+        description: "Brian Lee가 만드는 Adobe Express 애드온.",
+        intro: "Adobe Express 애드온을 만듭니다. 출시한 애드온을 이곳에 올립니다.",
+        overview: [],
+        none: "아직 출시한 애드온이 없습니다.", some: "",
         soon: "개발 중이며 아직 출시하지 않았습니다.", open: "Adobe Express에서 열기",
         trial: "Adobe Express에서 시험판 써 보기", trialNote: "아직 마켓에 출시하지 않았습니다. 링크를 누르면 내 Adobe Express 계정에 시험판이 추가되며, 시험판은 바뀌거나 중단될 수 있습니다.",
-        sample: "샘플 영상", sampleNote: "오른쪽 패널은 실제 애드온을 조작하며 녹화한 것이고, 학습지는 Adobe Express 페이지를 대신한 예시입니다. 소리는 없습니다.",
+        sample: "샘플 영상", sampleNote: "실제 애드온을 조작하며 녹화한 것입니다. 소리는 없습니다.",
         screens: "화면", shown: "애드온 화면과 애드온이 만든 결과입니다. 누르면 크게 볼 수 있습니다.",
         gallery: "그릴 수 있는 것", made: "모두 이 애드온으로 그린 그림입니다. 누르면 크게 볼 수 있습니다.",
         data: "개인정보", dataText: "애드온은 사용자의 브라우저 안에서 동작합니다. 입력한 내용과 고른 파일을 저에게도 다른 곳에도 보내지 않으며, 가입할 필요가 없습니다.",
         all: "애드온 전체 보기",
-        contactText: "궁금한 점, 오류, 추가했으면 하는 그림이 있으면 알려 주세요.",
+        contactText: "궁금한 점, 오류, 요청이 있으면 알려 주세요.",
         about: "문의 대상", general: "기타", email: "답장받을 이메일", message: "내용", send: "보내기",
         sending: "보내는 중…", sent: "보냈습니다. 적어 주신 이메일로 답장하겠습니다.", failed: "보내지 못했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요.",
         use: "이메일 주소는 답장에만 씁니다."
@@ -159,14 +154,14 @@ for (const language of ["en", "ko"]) {
     <h1>Brian Lee</h1>
     <p>${t.intro}</p>
   </div>
-  <dl>
+  ${t.overview.length === 0 ? "" : `<dl>
 ${t.overview.map(([term, text]) => `    <dt>${term}</dt>\n    <dd>${text.replace(/\{(\w+)\}/g, (_, id) => `<a href="${t.base}${id}/">${addons.find(a => a.id === id).name}</a>`)}</dd>`).join("\n")}
-  </dl>
+  </dl>`}
 </section>
 <section class="addons" id="addons">
   <h2>${t.addons}</h2>
   ${note && `<p>${note}</p>`}
-  <ul class="cards">
+  ${addons.length === 0 ? "" : `<ul class="cards">
 ${addons
     .map((a, i) => {
         const cover = a.pictures.find(([name]) => name === a.cover);
@@ -177,7 +172,7 @@ ${addons
     </a></li>`;
     })
     .join("\n")}
-  </ul>
+  </ul>`}
 </section>
 ${contact(t, t.general)}`
     });
